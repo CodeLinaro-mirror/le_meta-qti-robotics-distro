@@ -18,6 +18,7 @@ PACKAGES = ' \
 RDEPENDS:packagegroup-qcom-robotics = "\
     packagegroup-robotics-filesystem-utils \
     packagegroup-robotics-support-utils \
+    modemmanager \
     "
 
 RDEPENDS:packagegroup-robotics-support-utils = "\

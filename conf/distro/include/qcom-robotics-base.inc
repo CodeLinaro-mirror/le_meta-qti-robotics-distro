@@ -1,4 +1,4 @@
-DISTRO_VERSION ??= "0.0"
+DISTRO_VERSION ??= "1.0"
 
 # SDK variables.
 SDK_VERSION = "${DISTRO_VERSION}"
@@ -11,9 +11,12 @@ TARGET_VENDOR = "-qcom"
 # to make the python below work. Local, site and auto.conf will override it.
 TCMODE ?= "default"
 
-DISTRO_FEATURES:append = " pam systemd"
+DISTRO_FEATURES:append = " pam overlayfs acl xattr selinux ptest security virtualization"
 
+# Use systemd init manager for system initialization.
+INIT_MANAGER = "systemd"
 VIRTUAL-RUNTIME_init_manager = "systemd"
+VIRTUAL-RUNTIME_dev_manager  = "udev"
 
 PACKAGECONFIG:append:pn-systemd = " resolved networkd"
 
@@ -44,3 +47,10 @@ INHERIT += "uninative"
 
 # GCC Version
 GCCVERSION = "11.4%"
+
+#Selinux support
+DISTRO_FEATURES_FILTER_NATIVE:append = " selinux"
+DISTRO_FEATURES_FILTER_NATIVESDK:append = " selinux"
+DISTRO_EXTRA_RDEPENDS:append = " ${@bb.utils.contains('DISTRO_FEATURES','selinux', 'packagegroup-selinux-minimal', '', d)}"
+PREFERRED_PROVIDER_virtual/refpolicy = "refpolicy-mls"
+DEFAULT_ENFORCING = "permissive"
