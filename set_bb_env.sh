@@ -35,7 +35,6 @@ THIS_SCRIPT=$(readlink -f ${BASH_SOURCE[0]})
 scriptdir="$(dirname "${THIS_SCRIPT}")"
 # Find where the workspace is...
 WS=$(readlink -f $scriptdir/../..)
-echo "ws:${WS}"
 source ${WS}/setup-environment
 
 cat >> ${BUILDDIR}/conf/bblayers.conf <<EOF
