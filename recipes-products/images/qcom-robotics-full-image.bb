@@ -1,22 +1,10 @@
-require qcom-robotics-minimal-image.bb
+require recipes-products/images/qcom-multimedia-full-image.bb
 
-SUMMARY = "Basic robotics console image"
+SUMMARY = "Full multimedia image with ros and qirf sdk"
 
 LICENSE = "BSD-3-Clause-Clear"
 
-IMAGE_FEATURES += "package-management ssh-server-openssh"
-
 CORE_IMAGE_BASE_INSTALL += " \
     packagegroup-qcom-robotics \
+    ${@bb.utils.contains('DISTRO_FEATURES', 'ros2-humble', 'packagegroup-qti-ros2-humble', '', d)} \
 "
-
-CORE_IMAGE_EXTRA_INSTALL += " \
-    libgomp \
-    libgomp-dev \
-    libgomp-staticdev \
-    packagegroup-qcom-securemsm \
-"
-
-# docker pulls runc/containerd, which in turn recommend lxc unecessarily
-
-BAD_RECOMMENDATIONS:append = " lxc"
