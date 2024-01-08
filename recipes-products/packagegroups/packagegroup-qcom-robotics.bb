@@ -21,6 +21,7 @@ RDEPENDS:packagegroup-qcom-robotics = "\
     modemmanager \
     librealsense2 \
     ${@bb.utils.contains('DISTRO_FEATURES', 'ros2-humble', 'rplidar-ros2', '', d)} \
+    ${@bb.utils.contains('DISTRO_FEATURES', 'ros2-humble', 'sensor-service sensor-client imu-ros2node', '', d)} \
     "
 
 RDEPENDS:packagegroup-robotics-support-utils = "\
