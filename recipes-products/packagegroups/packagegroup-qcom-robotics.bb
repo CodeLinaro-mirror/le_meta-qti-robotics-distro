@@ -20,8 +20,13 @@ RDEPENDS:packagegroup-qcom-robotics = "\
     ${@bb.utils.contains('DISTRO_FEATURES', 'ros2-humble', 'packagegroup-qti-ros2-humble', '', d)} \
     modemmanager \
     librealsense2 \
-    ${@bb.utils.contains('DISTRO_FEATURES', 'ros2-humble', 'rplidar-ros2', '', d)} \
-    ${@bb.utils.contains('DISTRO_FEATURES', 'ros2-humble', 'sensor-service sensor-client imu-ros2node', '', d)} \
+    librealsense2-dev \
+    librealsense2-tests \
+    ${@bb.utils.contains('DISTRO_FEATURES', 'ros2-humble', 'rplidar-ros2 rplidar-ros2-dev \
+    realsense2-camera-msgs realsense2-camera-msgs-dev \
+    realsense2-camera realsense2-camera-dev \
+    sensor-service sensor-client imu-ros2node \
+    nav2-bringup nav2-bringup-dev', '', d)} \
     "
 
 RDEPENDS:packagegroup-robotics-support-utils = "\
