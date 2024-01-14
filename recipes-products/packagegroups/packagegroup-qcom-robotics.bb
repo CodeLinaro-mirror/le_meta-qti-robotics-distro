@@ -21,5 +21,8 @@ RDEPENDS:packagegroup-qcom-robotics = " \
     realsense2-camera-msgs realsense2-camera-msgs-dev \
     realsense2-camera realsense2-camera-dev \
     sensor-service sensor-client imu-ros2node \
-    nav2-bringup nav2-bringup-dev', '', d)} \
-    "
+    nav2-bringup nav2-bringup-dev \
+    auto-explore follow-me \
+    dfs vio \
+    mono-vslam depth-vslam stereo-vslam voxel-map', '', d)} \
+"
