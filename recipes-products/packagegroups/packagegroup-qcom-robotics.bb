@@ -20,7 +20,7 @@ RDEPENDS:packagegroup-qcom-robotics = " \
     ${@bb.utils.contains('DISTRO_FEATURES', 'ros2-humble', 'rplidar-ros2 rplidar-ros2-dev \
     realsense2-camera-msgs realsense2-camera-msgs-dev \
     realsense2-camera realsense2-camera-dev \
-    sensor-service sensor-client imu-ros2node \
+    sensor-service sensor-client qrb-ros-imu \
     nav2-bringup nav2-bringup-dev \
     auto-explore follow-me \
     dfs vio \
