@@ -55,3 +55,9 @@ TOOLCHAIN_TARGET_TASK:append = "${@bb.utils.contains('DISTRO_FEATURES', 'ros2-hu
     foonathan-memory-staticdev \
     opencv-staticdev \
 ', '', d)}"
+
+# To provide libs for GPIO sample in sdk
+TOOLCHAIN_TARGET_TASK:append = " \
+    libgpiod \
+    libgpiod-dev \
+"
