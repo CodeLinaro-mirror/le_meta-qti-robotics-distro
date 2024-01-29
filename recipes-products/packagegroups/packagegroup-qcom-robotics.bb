@@ -24,5 +24,6 @@ RDEPENDS:packagegroup-qcom-robotics = " \
     nav2-bringup nav2-bringup-dev \
     auto-explore follow-me \
     dfs vio \
+    ocr-service \
     mono-vslam depth-vslam stereo-vslam voxel-map', '', d)} \
 "
