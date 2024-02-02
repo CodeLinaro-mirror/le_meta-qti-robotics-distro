@@ -8,3 +8,8 @@ CORE_IMAGE_BASE_INSTALL += " \
     packagegroup-qcom-robotics \
     ${@bb.utils.contains('DISTRO_FEATURES', 'ros2-humble', 'packagegroup-qti-ros2-humble', '', d)} \
 "
+
+CORE_IMAGE_EXTRA_INSTALL += " \
+    libgpiod \
+    libgpiod-dev \
+"
