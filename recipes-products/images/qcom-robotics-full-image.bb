@@ -13,3 +13,5 @@ CORE_IMAGE_EXTRA_INSTALL += " \
     libgpiod \
     libgpiod-dev \
 "
+
+TOOLCHAIN_TARGET_TASK:remove = "packagegroup-qcom-robotics"

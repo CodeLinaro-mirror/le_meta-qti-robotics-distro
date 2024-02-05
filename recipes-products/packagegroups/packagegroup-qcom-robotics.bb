@@ -14,17 +14,15 @@ PACKAGES = ' \
     '
 
 RDEPENDS:packagegroup-qcom-robotics = " \
-    librealsense2 \
-    librealsense2-dev \
-    librealsense2-tests \
-    ${@bb.utils.contains('DISTRO_FEATURES', 'ros2-humble', 'rplidar-ros2 rplidar-ros2-dev \
-    realsense2-camera-msgs realsense2-camera-msgs-dev \
-    realsense2-camera realsense2-camera-dev \
-    sensor-service sensor-client qrb-ros-imu \
-    nav2-bringup nav2-bringup-dev \
-    qrb-ros-camera dmabuf-transport\
-    auto-explore follow-me \
-    dfs vio \
-    ocr-service \
-    mono-vslam depth-vslam stereo-vslam voxel-map', '', d)} \
+    qirf-librealsense2 \
+    ${@bb.utils.contains('DISTRO_FEATURES', 'ros2-humble', ' \
+    qirf-rplidar-ros2 \
+    qirf-realsense2-camera \
+    qirf-realsense2-camera-msgs \
+    qirf-nav2-bringup \
+    qrb-ros-camera dmabuf-transport \
+    sensor-service \
+    sensor-client \
+    qirf-qrb-ros-imu \
+    ', '', d)} \
 "
