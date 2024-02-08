@@ -22,6 +22,7 @@ RDEPENDS:packagegroup-qcom-robotics = " \
     realsense2-camera realsense2-camera-dev \
     sensor-service sensor-client qrb-ros-imu \
     nav2-bringup nav2-bringup-dev \
+    qrb-ros-camera dmabuf-transport\
     auto-explore follow-me \
     dfs vio \
     ocr-service \
