@@ -20,9 +20,10 @@ RDEPENDS:packagegroup-qcom-robotics = " \
     qirf-realsense2-camera \
     qirf-realsense2-camera-msgs \
     qirf-nav2-bringup \
-    qrb-ros-camera dmabuf-transport \
+    dmabuf-transport \
     sensor-service \
     sensor-client \
     qirf-qrb-ros-imu \
+    qirf-qrb-ros-camera \
     ', '', d)} \
 "
