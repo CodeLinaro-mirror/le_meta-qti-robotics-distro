@@ -25,5 +25,8 @@ RDEPENDS:packagegroup-qcom-robotics = " \
     sensor-client \
     qirf-qrb-ros-imu \
     qirf-qrb-ros-camera \
+    battery-service \
+    battery-client \
+    qirf-qrb-ros-battery \
     ', '', d)} \
 "
