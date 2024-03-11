@@ -1,6 +1,6 @@
-require recipes-products/images/qcom-multimedia-full-image.bb
+require recipes-products/images/qcom-multimedia-image.bb
 
-SUMMARY = "Full multimedia image with ros and qirf sdk"
+SUMMARY = "multimedia image with ros and qirf sdk"
 
 LICENSE = "BSD-3-Clause-Clear"
 
