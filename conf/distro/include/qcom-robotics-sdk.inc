@@ -69,3 +69,5 @@ TOOLCHAIN_TARGET_TASK:append = " \
     libgpiod \
     libgpiod-dev \
 "
+
+TOOLCHAIN_TARGET_TASK:remove = "qirp-sdk"
