@@ -1,4 +1,4 @@
-require recipes-products/images/qcom-multimedia-image.bb
+include recipes-products/images/qcom-multimedia-image.bb
 
 SUMMARY = "multimedia image with ros and qirf sdk"
 
