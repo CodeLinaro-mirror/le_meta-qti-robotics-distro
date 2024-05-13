@@ -70,4 +70,31 @@ TOOLCHAIN_TARGET_TASK:append = " \
     libgpiod-dev \
 "
 
+# To provide libs for VSLAM ROS node compile in SDK
+TOOLCHAIN_HOST_TASK:append = "${@bb.utils.contains('DISTRO_FEATURES', 'ros2-humble', ' \
+    nativesdk-ament-package \
+', '', d)}"
+
+TOOLCHAIN_TARGET_TASK:append = "${@bb.utils.contains('DISTRO_FEATURES', 'ros2-humble', ' \
+    ament-cmake \
+    ament-cmake-auto \
+    rclcpp \
+    sensor-msgs \
+    nav-msgs \
+    std-msgs \
+    geometry-msgs \
+    tf2 \
+    tf2-ros \
+    tf2-geometry-msgs \
+    cv-bridge \
+    image-transport \
+    rosidl-adapter \
+    adreno \
+    fastcv-binaries \
+    ncnn-dev \
+    rclcpp-components \
+    rcutils \
+    qrb-ros-camera \
+', '', d)}"
+
 TOOLCHAIN_TARGET_TASK:remove = "qirp-sdk"
