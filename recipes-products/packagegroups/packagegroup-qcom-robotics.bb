@@ -65,5 +65,7 @@ RDEPENDS:packagegroup-qcom-robotics = " \
     ncnn-dev \
     rclcpp-components \
     rcutils \
+    libgpiod \
+    libgpiod-dev \
     ', '', d)} \
 "
