@@ -60,6 +60,9 @@ RDEPENDS:packagegroup-qcom-robotics = " \
     rcutils \
     libgpiod \
     libgpiod-dev \
+    xacro \
+    robot-state-publisher \
+    urdf-parser-plugin \
     ', '', d)} \
 "
 RDEPENDS:packagegroup-qcom-robotics:append:qcm6490:qcom-custom-bsp = " \
