@@ -70,8 +70,8 @@ RDEPENDS:packagegroup-qcom-robotics:append:qcm6490:qcom-custom-bsp = " \
     sensor-client \
     battery-client \
     syslog-plumber \
-    camera-server \
+    qcom-camera-server \
     adreno \
-    fastcv-binaries \
+    qcom-fastcv-binaries \
     ', '', d)} \
 "
