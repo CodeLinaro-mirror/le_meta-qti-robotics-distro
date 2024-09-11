@@ -60,6 +60,9 @@ RDEPENDS:packagegroup-qcom-robotics = " \
     rcutils \
     libgpiod \
     libgpiod-dev \
+    xacro \
+    robot-state-publisher \
+    urdf-parser-plugin \
     ', '', d)} \
 "
 RDEPENDS:packagegroup-qcom-robotics:append:qcm6490:qcom-custom-bsp = " \
@@ -67,8 +70,8 @@ RDEPENDS:packagegroup-qcom-robotics:append:qcm6490:qcom-custom-bsp = " \
     sensor-client \
     battery-client \
     syslog-plumber \
-    camera-server \
-    adreno \
-    fastcv-binaries \
+    qcom-camera-server \
+    ${GL_PROVIDER} \
+    qcom-fastcv-binaries \
     ', '', d)} \
 "
