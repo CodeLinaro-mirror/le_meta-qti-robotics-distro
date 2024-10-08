@@ -3,7 +3,7 @@ LICENSE = "BSD-3-Clause"
 
 inherit packagegroup
 
-PACKAGE_ARCH = "${TUNE_PKGARCH}"
+PACKAGE_ARCH = "${SOC_ARCH}"
 
 PACKAGES = "\
     ${PN} \

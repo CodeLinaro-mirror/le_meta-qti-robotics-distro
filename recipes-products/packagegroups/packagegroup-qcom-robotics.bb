@@ -3,7 +3,7 @@ DESCRIPTION = "Robotics Package group for SDK and ESDK"
 
 LICENSE = "BSD-3-Clause-Clear"
 
-PACKAGE_ARCH = "${TUNE_PKGARCH}"
+PACKAGE_ARCH = "${SOC_ARCH}"
 
 inherit packagegroup
 
