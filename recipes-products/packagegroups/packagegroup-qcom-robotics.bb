@@ -63,6 +63,7 @@ RDEPENDS:packagegroup-qcom-robotics = " \
     xacro \
     robot-state-publisher \
     urdf-parser-plugin \
+    vision-msgs \
     ', '', d)} \
 "
 RDEPENDS:packagegroup-qcom-robotics:append:qcm6490:qcom-custom-bsp = " \
