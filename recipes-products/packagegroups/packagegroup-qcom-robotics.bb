@@ -69,6 +69,7 @@ RDEPENDS:packagegroup-qcom-robotics:append:qcm6490:qcom-custom-bsp = " \
     ${@bb.utils.contains('DISTRO_FEATURES', 'ros2-humble', ' \
     sensor-client \
     battery-client \
+    battery-service \
     syslog-plumber \
     qcom-camera-server \
     ${GL_PROVIDER} \
