@@ -3,7 +3,7 @@ DESCRIPTION = "Robotics Package group for SDK and ESDK"
 
 LICENSE = "BSD-3-Clause-Clear"
 
-PACKAGE_ARCH = "${TUNE_PKGARCH}"
+PACKAGE_ARCH = "${SOC_ARCH}"
 
 inherit packagegroup
 
@@ -63,12 +63,14 @@ RDEPENDS:packagegroup-qcom-robotics = " \
     xacro \
     robot-state-publisher \
     urdf-parser-plugin \
+    vision-msgs \
     ', '', d)} \
 "
 RDEPENDS:packagegroup-qcom-robotics:append:qcm6490:qcom-custom-bsp = " \
     ${@bb.utils.contains('DISTRO_FEATURES', 'ros2-humble', ' \
     sensor-client \
     battery-client \
+    battery-service \
     syslog-plumber \
     qcom-camera-server \
     ${GL_PROVIDER} \
